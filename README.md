@@ -56,5 +56,5 @@ The system utilizes a split-architecture design:
 ---
 
 ##  Authors & Contributions
-* **Project Team:** [Jack Sarina / Jackson Adams, Jawei Zou, Jackie White]
+* **Project Team:** Jack Sarina / Jackson Adams, Jawei Zou, Jackie White
 * **Open Source:** Contributions, forks, and suggestions are welcome! Please open an issue if you have questions.
