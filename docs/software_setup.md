@@ -16,6 +16,7 @@
 
 ## Pin Map
 * | Sensor | Pin |
+* | --- | --- |
 * | IR break-beam (movement) | pin 10 |
 * | Hall effect sensor (wheel) | pin 2 |
 * | KY-037 microphone sensor | pin 13 & pin A0 |
@@ -26,3 +27,10 @@
 * Record the tare reading with the platform empty; place a known mass, compute 
 calibration_factor = current_factor × displayed_weight / known_weight
 * Store the new calibration factors in main_mcu.ino under "variables & timing", and verify with a second mass.
+
+# 2. Raspberry Pi 3B
+* Raspberry Pi OS (64-bit), headless SSH enabled
+
+## Login
+* Once setup for the Pi has been completed, sign into the Pi using the following commands.
+* 
