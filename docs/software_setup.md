@@ -6,7 +6,8 @@
 | Raspberry Pi 3B | software/ | Python |
 
 # 1. Arduino Mega
-***Requirements**: Arduino IDE, plus Sensors.h, HX711.h, & Servo.h libraries
+
+## Requirements: Arduino IDE, plus Sensors.h, HX711.h, & Servo.h libraries
 
 ## Flash: 
 * 1. Open firmware/main_mcu/main_mcu.ino
@@ -15,7 +16,6 @@
 
 ## Pin Map
 * | Sensor | Pin |
-* | --- | --- | --- |
 * | IR break-beam (movement) | pin 10 |
 * | Hall effect sensor (wheel) | pin 2 |
 * | KY-037 microphone sensor | pin 13 & pin A0 |
