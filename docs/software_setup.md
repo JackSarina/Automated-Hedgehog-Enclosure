@@ -1,4 +1,4 @@
-# Firmware & Software Setup
+# Firmware & Software Setup (in progress)
 
 | Target | Path | Language |
 | --- | --- | --- |
@@ -15,13 +15,13 @@
 * 3. Upload, then open Serial Monitor at 115200 baud rate to confirm data is streaming
 
 ## Pin Map
-* | Sensor | Pin |
-* | --- | --- |
-* | IR break-beam (movement) | pin 10 |
-* | Hall effect sensor (wheel) | pin 2 |
-* | KY-037 microphone sensor | pin 13 & pin A0 |
-* | Load cell dout & sck | pin 3 (dout) & pin 4 (sck) |
-* | SG 90 servo motor | pin 5 |
+| Sensor | Pin |
+| --- | --- |
+| IR break-beam (movement) | pin 10 |
+| Hall effect sensor (wheel) | pin 2 |
+| KY-037 microphone sensor | pin 13 & pin A0 |
+| Load cell dout & sck | pin 3 (dout) & pin 4 (sck) |
+| SG 90 servo motor | pin 5 |
 
 ## Load Cell Calibration 
 * Record the tare reading with the platform empty; place a known mass, compute 
